@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Voice Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "gmail_voice_agent",
+      "type": "Agent",
+      "label": "Gmail Voice Assistant",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Voice Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "gmail_voice_agent"
+    },
+    {
+      "source": "gmail_voice_agent",
+      "target": "output_node"
+    }
+  ]
+}

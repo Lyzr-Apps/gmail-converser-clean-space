@@ -1,0 +1,8 @@
+{
+  "agent_name": "Gmail Voice Assistant",
+  "agent_id": "698efdfe40511e94b7dafbc3",
+  "description": "Conversational voice agent that fetches and summarizes unread emails from Gmail, answering questions like \"What are my unread emails?\" and \"Any important emails today?\" in natural spoken language",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
